@@ -1,0 +1,7 @@
+time_specification,baseline_comments,growth,admissible,undefined,GWKP,GWKP_percent
+equal7d,zero_baseline,7774,7769,5,0,0.000000000000
+equal7d,positive_baseline,7706,7706,0,1784,23.150791590968
+equal7d,all,15480,15475,5,1784,11.528271405493
+historical,zero_baseline,8490,8486,4,0,0.000000000000
+historical,positive_baseline,8456,8456,0,2146,25.378429517502
+historical,all,16946,16942,4,2146,12.666745366545

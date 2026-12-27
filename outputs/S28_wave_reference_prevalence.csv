@@ -1,0 +1,5 @@
+Specification,Transition,CL,CLK,CLKG
+Equal seven-day,1->2,1484/5646,972/7950,992/7952
+Equal seven-day,2->3,1400/5422,812/7525,803/7528
+Historical,1->2,1623/5960,1139/8599,1154/8602
+Historical,2->3,1606/6087,1007/8343,1011/8344

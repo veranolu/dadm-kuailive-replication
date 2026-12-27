@@ -1,0 +1,18 @@
+{
+  "models": 67,
+  "model_pass": 67,
+  "fields": 536,
+  "fields_pass": 536,
+  "max_absolute_errors": {
+    "N": 0.0,
+    "N_GWKP": 0.0,
+    "coefficient_D": 3.457535058259964e-08,
+    "robust_SE": 1.6452759155072272e-08,
+    "CI_lower": 3.3993273973464966e-08,
+    "CI_upper": 3.5332050174474716e-08,
+    "p_value": 3.9909742177712815e-13,
+    "R_squared": 3.469446951953614e-16
+  },
+  "mismatch_models": [],
+  "boundary": "Uses K04 registered design/sample construction, independently computes OLS/HC1 in NumPy; not original pipeline or raw-event run."
+}

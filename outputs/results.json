@@ -1,0 +1,100 @@
+{
+  "equal7d": {
+    "users": 20575,
+    "records": 61725,
+    "transitions": 41150,
+    "growth": 15480,
+    "admissible": 15475,
+    "gwkp": 1784,
+    "ties": 89,
+    "common": 11068,
+    "CL_gwkp": 2884,
+    "CLK_common_gwkp": 1784,
+    "switches": 2560,
+    "component": {
+      "click_positive": 1782,
+      "like_positive": 1314,
+      "both_positive": 1312,
+      "surrounding_increment_gt_focal": 1782,
+      "mean_dc": 3.344730941704036,
+      "mean_dk": 78.73934977578476,
+      "mean_dl": 2.9198430493273544,
+      "click_fraction_net_increment": 0.9642435475013729
+    },
+    "primary_CI": {
+      "prevalence": [
+        0.11033679514536009,
+        0.12018316011135008
+      ]
+    },
+    "primary_clusters": 13988,
+    "common_CI": {
+      "CL": [
+        0.25261978395172996,
+        0.26845383119505256
+      ],
+      "CLK": [
+        0.15452721652985263,
+        0.16801294607874134
+      ],
+      "gap": [
+        0.09078577610710176,
+        0.10794439221536624
+      ],
+      "switch": [
+        0.2236505553935343,
+        0.2394341447441067
+      ]
+    },
+    "common_clusters": 10031
+  },
+  "historical": {
+    "users": 20576,
+    "records": 61728,
+    "transitions": 41152,
+    "growth": 16946,
+    "admissible": 16942,
+    "gwkp": 2146,
+    "ties": 96,
+    "common": 12047,
+    "CL_gwkp": 3229,
+    "CLK_common_gwkp": 2146,
+    "switches": 2849,
+    "component": {
+      "click_positive": 2143,
+      "like_positive": 1607,
+      "both_positive": 1604,
+      "surrounding_increment_gt_focal": 2143,
+      "mean_dc": 3.406337371854613,
+      "mean_dk": 76.39608574091332,
+      "mean_dl": 2.965983224603914,
+      "click_fraction_net_increment": 0.9626271937807893
+    },
+    "primary_CI": {
+      "prevalence": [
+        0.12163822472813064,
+        0.13154814153703717
+      ]
+    },
+    "primary_clusters": 14982,
+    "common_CI": {
+      "CL": [
+        0.26044997509275186,
+        0.27599600088435483
+      ],
+      "CLK": [
+        0.1712954110033566,
+        0.18482093327291912
+      ],
+      "gap": [
+        0.08166153333888287,
+        0.09814348980891353
+      ],
+      "switch": [
+        0.229158880981533,
+        0.24449234309987128
+      ]
+    },
+    "common_clusters": 10687
+  }
+}

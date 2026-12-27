@@ -1,0 +1,24 @@
+V6.5 verification status (actual KuaiLive-derived panels)
+
+Official archive MD5: 9f0f13950f677a0d9d2224c3e7abb553 (matched in earlier raw reconstruction)
+Official archive SHA-256: 2edb01ecd45e1846f28c7e5c0d842866f3c307515d49e81c8377c58d36515e1d
+ZIP CRC: all entries passed in the earlier raw reconstruction.
+
+Equal seven-day primary panel: 20,575 users; 61,725 user-wave rows.
+Historical sensitivity panel: 20,576 users; 61,728 user-wave rows.
+User-cluster bootstrap: 5,000 draws per family/specification; seed 20261002.
+Watch-time models: 67/67 passed; 536/536 registered numeric fields matched.
+Overall V6.5 computational validator: 38/38 combined checks passed.
+Final seven-stage downstream rerun: all stages exited zero; raw_event_clean_run=false.
+
+The expected files are frozen comparison targets and were not overwritten by the run.
+See outputs/validation_checks.csv and outputs/watch_models_67_comparison.csv for actual comparisons.
+Figure 1 and manuscript-only schema tables are not falsely labelled as computed outputs.
+The final repaired V6.5 entrypoint has not been rerun continuously from raw events with every stage green.
+
+V7.2 / 1.1.0-rc.2 incremental status:
+The scientific expectations above are inherited unchanged. K05 did not rerun the
+67 models or reconstruct panels. Existing aggregate outputs were compared with
+frozen expectations; raw_event_clean_run=false remains unchanged.
+Private-panel-dependent exact-classifier and independent OLS audits were not
+rerun in K05 and remain inherited evidence, not new K05 execution.

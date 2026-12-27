@@ -1,0 +1,85 @@
+{
+  "exhaustive_count_vectors_0_to_10": 14641,
+  "additional_boundary_and_large_integer_cases": 6,
+  "mismatches": 0,
+  "equal7d": {
+    "sha256": "3d5199f7db91f6f0858d3a0d3f59a3556c08628cf17267ea66631b02b09761dc",
+    "users": 20575,
+    "exact_oracle_comparisons": {
+      "CL": 41150,
+      "CLK": 41150,
+      "CLKG": 41150
+    },
+    "counts": {
+      "nominal": 41150,
+      "CL_growth": 15480,
+      "CL_admissible": 11068,
+      "CLK_growth": 15480,
+      "CLK_admissible": 15475,
+      "CLKG_growth": 15480,
+      "CLKG_admissible": 15480,
+      "CL_undefined": 4412,
+      "CL_GWKP": 2884,
+      "CLK_GWKP": 1784,
+      "CLKG_GWKP": 1795,
+      "CL_tie": 620,
+      "CLKG_tie": 71,
+      "CLK_tie": 89,
+      "CLK_undefined": 5
+    },
+    "common_matrix": {
+      "CL_0_CLK_0": 7454,
+      "CL_1_CLK_0": 1830,
+      "CL_0_CLK_1": 730,
+      "CL_1_CLK_1": 1054
+    },
+    "layers": {
+      "zero_baseline_growth": 7774,
+      "zero_baseline_eligible": 7769,
+      "zero_baseline_GWKP": 0,
+      "positive_baseline_growth": 7706,
+      "positive_baseline_eligible": 7706,
+      "positive_baseline_GWKP": 1784
+    }
+  },
+  "historical": {
+    "sha256": "d50e9302f82b3a5b6e116abba9853b01fcb6a06ecf14205785613d68c1f846f9",
+    "users": 20576,
+    "exact_oracle_comparisons": {
+      "CL": 41152,
+      "CLK": 41152,
+      "CLKG": 41152
+    },
+    "counts": {
+      "nominal": 41152,
+      "CL_growth": 16946,
+      "CL_admissible": 12047,
+      "CLK_growth": 16946,
+      "CLK_admissible": 16942,
+      "CLKG_growth": 16946,
+      "CLKG_admissible": 16946,
+      "CL_undefined": 4899,
+      "CL_GWKP": 3229,
+      "CLK_GWKP": 2146,
+      "CLKG_GWKP": 2165,
+      "CL_tie": 700,
+      "CLK_tie": 96,
+      "CLKG_tie": 80,
+      "CLK_undefined": 4
+    },
+    "common_matrix": {
+      "CL_0_CLK_0": 7935,
+      "CL_1_CLK_0": 1966,
+      "CL_0_CLK_1": 883,
+      "CL_1_CLK_1": 1263
+    },
+    "layers": {
+      "zero_baseline_growth": 8490,
+      "zero_baseline_eligible": 8486,
+      "zero_baseline_GWKP": 0,
+      "positive_baseline_growth": 8456,
+      "positive_baseline_eligible": 8456,
+      "positive_baseline_GWKP": 2146
+    }
+  }
+}

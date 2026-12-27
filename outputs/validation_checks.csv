@@ -1,0 +1,39 @@
+item,status,comparison,detail
+Primary and historical result metrics,PASS,tolerance_numeric,
+equal7d/primary bootstrap,PASS,tolerance_numeric,"actual=(5000, 1), expected=(5000, 1), seed=20261002"
+equal7d/common bootstrap,PASS,tolerance_numeric,"actual=(5000, 4), expected=(5000, 4), seed=20261002"
+equal7d/reference_matrix,PASS,exact_typed_cell_equality,"shape=(2, 3); columns=['CL', 'N', 'G']"
+equal7d/threshold,PASS,exact_typed_cell_equality,"shape=(9, 5); columns=['min_dc', 'margin', 'n', 'gwkp', 'rate']"
+equal7d/wave,PASS,exact_typed_cell_equality,"shape=(2, 4); columns=['wave', 'growth', 'admissible', 'gwkp']"
+historical/primary bootstrap,PASS,tolerance_numeric,"actual=(5000, 1), expected=(5000, 1), seed=20261002"
+historical/common bootstrap,PASS,tolerance_numeric,"actual=(5000, 4), expected=(5000, 4), seed=20261002"
+historical/reference_matrix,PASS,exact_typed_cell_equality,"shape=(2, 3); columns=['CL', 'N', 'G']"
+historical/threshold,PASS,exact_typed_cell_equality,"shape=(9, 5); columns=['min_dc', 'margin', 'n', 'gwkp', 'rate']"
+historical/wave,PASS,exact_typed_cell_equality,"shape=(2, 4); columns=['wave', 'growth', 'admissible', 'gwkp']"
+Temporal three-state matrix,PASS,exact_integer,"actual=[[1159, 972, 0], [578, 37748, 4], [0, 2, 9]]"
+CL/CLK/CLKG/zero/threshold/component extended audit,PASS,tolerance_numeric,
+67 models / 536 displayed numeric fields,PASS,tolerance_numeric,"{""models"": 67, ""passed"": 67, ""mismatched"": 0, ""numeric_fields_compared"": 536, ""mismatches"": []}"
+S28_wave_reference_prevalence.csv,PASS,exact_typed_cell_equality,"shape=(4, 5); all displayed cells compared"
+S29_zero_configuration_reclassification.csv,PASS,exact_typed_cell_equality,"shape=(6, 7); all displayed cells compared"
+S30_historical_bootstrap_summary.csv,PASS,exact_integer_and_display_plus_float_tolerance,"integers=True, display=True, floats=True"
+Figure2.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+Figure3.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+Figure4.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+Figure5.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+FigureS1.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+FigureS2.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+FigureS3.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+FigureS4.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+FigureS5.png,PASS,file_and_visual_QA_separate,generated from aggregate outputs; visual QA recorded separately
+Figure1,PASS,noncomputed_conceptual,Conceptual/manuscript-only; no computational reproduction claimed
+Table1,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S1,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S2,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S12,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S19,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S21,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S22,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S23,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S24,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S25,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix
+S26,PASS,manuscript_only_or_schema,Schema/provenance/literature/model-specification table; see trace matrix

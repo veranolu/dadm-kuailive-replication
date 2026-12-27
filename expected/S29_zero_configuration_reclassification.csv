@@ -1,0 +1,7 @@
+Specification,Configuration,N,Stay non-GWKP,Enter GWKP,Exit GWKP,Stay GWKP
+Equal seven-day,All six counts positive,5273,3324,557,802,590
+Equal seven-day,At least one zero,5795,4130,173,1028,464
+Equal seven-day,Zero baseline likes; all other counts positive,1485,0,0,1028,457
+Historical,All six counts positive,5808,3550,695,872,691
+Historical,At least one zero,6239,4385,188,1094,572
+Historical,Zero baseline likes; all other counts positive,1661,0,0,1094,567

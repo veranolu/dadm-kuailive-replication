@@ -1,0 +1,4 @@
+asset,file,verification
+SM Table S31,S31_comment_activation.csv,Exact aggregate counts; rates conditional on admissible growth
+Main 3.3 / 4.3; SM S15,P4_DADM_Exact_Classifier_Validation.json,Exact integer and rational oracle agreement
+SM S9,P4_K04_OLS_Independent_Comparison.csv,67 models; 536 fields using independent numerical backend

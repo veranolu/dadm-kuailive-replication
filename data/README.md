@@ -1,0 +1,1 @@
+Obtain official KuaiLive data from https://doi.org/10.5281/zenodo.16565801. Do not commit raw or derived user-level data. Extract click.csv, like.csv, comment.csv, gift.csv, user.csv into a local directory.

@@ -1,0 +1,27 @@
+Specification,Quantity,Value
+equal7d,Balanced users,20575.0
+equal7d,User-wave records,61725.0
+equal7d,Adjacent transitions,41150.0
+equal7d,Comment-growth transitions,15480.0
+equal7d,CLK-admissible,15475.0
+equal7d,GWKP,1784.0
+equal7d,Common-defined,11068.0
+equal7d,CL GWKP on common,2884.0
+equal7d,CLK GWKP on common,1784.0
+equal7d,Reclassified,2560.0
+equal7d,Reclassification rate,0.23129743404409106
+equal7d,GWKP prevalence,0.11528271405492731
+equal7d,Click fraction of net surrounding increment,0.9642435475013729
+historical,Balanced users,20576.0
+historical,User-wave records,61728.0
+historical,Adjacent transitions,41152.0
+historical,Comment-growth transitions,16946.0
+historical,CLK-admissible,16942.0
+historical,GWKP,2146.0
+historical,Common-defined,12047.0
+historical,CL GWKP on common,3229.0
+historical,CLK GWKP on common,2146.0
+historical,Reclassified,2849.0
+historical,Reclassification rate,0.23649041255084252
+historical,GWKP prevalence,0.12666745366544682
+historical,Click fraction of net surrounding increment,0.9626271937807893

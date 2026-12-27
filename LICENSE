@@ -1,6 +1,17 @@
+# LICENSE — V1.1.0-rc.3
+
+Original code in scripts/, run_all.py, tests/ and verification_v7/*.py: MIT License (below).
+Original documentation in README.md, docs/, data/README.md and verification_v7/README.md: CC BY 4.0
+(https://creativecommons.org/licenses/by/4.0/).
+
+These author-selected licenses do not relicense KuaiLive or third-party
+dependencies. KuaiLive raw events and derived user-level panels are excluded.
+See docs/LICENSE_AND_ATTRIBUTION.md for the verified source-license discrepancy
+and the conservative data-use boundary.
+
 MIT License
 
-Copyright (c) 2026 veranolu
+Copyright (c) 2026 Dan Lu, Hongwei Liu, Zhouyang Liang, Xiuli Yu
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

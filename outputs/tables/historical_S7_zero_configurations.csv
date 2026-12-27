@@ -1,0 +1,11 @@
+configuration,N,Entry,Exit,Non_switch
+C_a,2760,0,0,2760
+L_a,1661,0,1094,567
+C_a+L_b,823,0,0,823
+L_b,644,107,0,537
+L_a+L_b,333,78,0,255
+C_a+L_b+K_b,7,0,0,7
+L_a+K_a,5,0,0,5
+L_a+K_a+L_b,3,3,0,0
+L_a+K_a+L_b+K_b,2,0,0,2
+C_a+K_b,1,0,0,1
